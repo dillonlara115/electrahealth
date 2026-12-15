@@ -248,7 +248,8 @@ style="display: none;">
       srt: "{{ srt }}",
       arrtgid:{{ arrtgid | json }},
       dataCustQue:{{ dataCustQue }},
-      dataFormQue:{{ dataFormQue | json }}
+      dataFormQue:{{ dataFormQue | json }},
+      dataStoreCount:{{ shop.metafields.wisernotify.main_widget_cnf.value.dataStoreCount | json }}
     },
     lstTag:{{ lstTag | json }}
       };

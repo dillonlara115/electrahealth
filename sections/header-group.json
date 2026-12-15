@@ -41,11 +41,40 @@
     "17852952366ba91087": {
       "type": "_blocks",
       "settings": {}
+    },
+    "announcement_bar_WhPPQn": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_di6BAc": {
+          "type": "announcement",
+          "settings": {
+            "text": "HOLIDAY SALE through Dec 15th- 15% off select products- Sale price displayed in the cart",
+            "link": "shopify://collections/black-friday"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_di6BAc"
+      ],
+      "custom_css": [
+        ".announcement-bar__message {font-size: 14px;}"
+      ],
+      "name": "t:sections.announcement-bar.presets.name",
+      "settings": {
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "color_scheme": "scheme-4",
+        "show_line_separator": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
     }
   },
   "order": [
     "top-bar",
     "header",
-    "17852952366ba91087"
+    "17852952366ba91087",
+    "announcement_bar_WhPPQn"
   ]
 }
