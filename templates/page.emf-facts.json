@@ -1,0 +1,136 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "facts": {
+      "type": "emf-facts",
+      "blocks": {
+        "fact_epa": {
+          "type": "fact",
+          "settings": {
+            "title": "EPA study finds microwave radiation directly affects cells",
+            "date": "January 1983",
+            "source": "A.P. Saunders",
+            "body": "<p>Before the US Environmental Protection Agency shut down all its research on microwave effects, two of its researchers found that “microwave radiation directly inhibits mitochondrial energy production pathways in rat brain, and that tissue heating is not a factor.”</p>",
+            "citation": "Project Summary by A.P. Saunders and Wm. T. Joines, EPA-600/S1-82-014, January 1983.",
+            "link_label": "Source"
+          }
+        },
+        "fact_radar": {
+          "type": "fact",
+          "settings": {
+            "title": "Police departments have banned the use of hand-held radar guns",
+            "date": "October 16, 1991",
+            "source": "The Hour",
+            "body": "<p>Some police departments have banned the use of hand-held radar guns because of the link between long-term exposure to EMR emitted by the device and cancer in police officers.</p>",
+            "link_url": "https://news.google.com/newspapers?id=dQYhAAAAIBAJ&sjid=f3YFAAAAIBAJ&pg=2297%2C2087466",
+            "link_label": "Source"
+          }
+        },
+        "fact_swedish": {
+          "type": "fact",
+          "settings": {
+            "title": "Swedish study of 500,000 people linked cancer to electromagnetic exposure",
+            "date": "October 26, 1992",
+            "source": "Time magazine",
+            "body": "<p>A 1992 Swedish study of 500,000 people conclusively linked cancer to electromagnetic exposure.</p>",
+            "link_url": "https://time.com/archive/6721516/danger-overhead/",
+            "link_label": "Source"
+          }
+        },
+        "fact_fcc": {
+          "type": "fact",
+          "settings": {
+            "title": "The FCC standards protect us from RF harm, right?",
+            "date": "January 7, 1994",
+            "source": "ARRL",
+            "body": "<p>ARRL (American Radio Relay League, the national association for amateur radio): “The FCC's standard does not protect against non-thermal effects.”</p>",
+            "citation": "Comments of the ARRL Bio-Effects Committee to the FCC, January 7, 1994.",
+            "link_label": "Source"
+          }
+        },
+        "fact_bp": {
+          "type": "fact",
+          "settings": {
+            "title": "Use of cell phones raises blood pressure",
+            "date": "August 26, 1998",
+            "source": "Dr. S. Braune",
+            "body": "<p>Radio frequency electromagnetic fields (EMFs) emitted by cell phones cause an increase in blood pressure, concludes a study conducted by Dr. S. Braune and colleagues of the University Neurology Clinic in Freiburg, Germany, and published in the British medical journal <em>The Lancet</em>.</p><p>Dr. Braune found a significant elevation in both systolic and diastolic blood pressure after exposure to EMFs compared with the unexposed session. The increase in blood pressure readings only occurred in test subjects using cell phones. The researchers concluded that the increase resulted from constriction of the arteries caused by radiofrequency electromagnetic fields, and that such an increase could have adverse effects on people with high blood pressure.</p>",
+            "link_url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(98)24025-6/fulltext",
+            "link_label": "Read the study in The Lancet (subscription required)"
+          }
+        },
+        "fact_insurance": {
+          "type": "fact",
+          "settings": {
+            "title": "Insurance giants Lloyd's of London and Swiss Re exclude paying for illness caused by long-term, low-level radiation",
+            "date": "September 1, 2001",
+            "source": "Barrie Trower",
+            "body": "<p>Two of the world's largest insurance companies, Lloyd's of London and Swiss Re, have recommended to other insurance companies, on the advice of Dr. Theodore Litovitz, Professor Emeritus of Physics at the Catholic University of America, that they write in exclusion clauses against paying compensation for illnesses caused by continuous long-term, low-level radiation.</p>",
+            "link_url": "http://web.archive.org/web/20260308135422/http://citizensforsafetechnology.org/Lloyds-of-London-excludes-coverage-for-RFEMR-claims,2,4168",
+            "link_label": "Source (archived)"
+          }
+        },
+        "fact_tumor": {
+          "type": "fact",
+          "settings": {
+            "title": "Brain tumor epidemic curve predictions",
+            "date": "August 1, 2007",
+            "source": "Dr. George Carlo",
+            "body": "<p>Here in the US, we're six years behind in getting the brain tumor database completed, and currently the best data are from 1999. By the time you see any data showing an increase, the ticking time bomb is set. Epidemic curve projections indicate that in 2006, we can expect to see 40,000 to 50,000 cases of brain and eye cancer. This is based on published peer-reviewed studies that allow calculation of risk and construction of epidemic curves. By 2010, says Dr. Carlo, expect that number to be between 400,000 and 500,000 new cases worldwide.</p><p>“This means we're on the beginning curve of an epidemic, with epidemic defined as a change in the occurrence of a disease that is so dramatic in its increase that it portends serious public health consequences,” says Dr. Carlo.</p>",
+            "citation": "Originally published by Life Extension (lef.org), 2007.",
+            "link_label": "Source"
+          }
+        },
+        "fact_microwaves": {
+          "type": "fact",
+          "settings": {
+            "title": "The government says microwaves are safe, right?",
+            "date": "November 18, 2013",
+            "source": "EMFAnalysis.com",
+            "body": "<p>The state says microwave radiation is safe, but consider all the toxins which were once “extensively tested and considered safe” by the state:</p><ul><li>DDT</li><li>Thalidomide</li><li>Smoking</li><li>Asbestos</li><li>Lead paint</li><li>Tetraethyl lead</li><li>PCBs</li><li>Mercury</li><li>Methylmercury</li><li>DES</li><li>Dioxins</li><li>MTBE</li><li>Agent Orange</li><li>Plutonium dust</li></ul>",
+            "citation": "EMFAnalysis.com, November 2013.",
+            "link_label": "Source"
+          }
+        },
+        "fact_bee": {
+          "type": "fact",
+          "settings": {
+            "title": "Bee sting reactions are analogous to electromagnetic hypersensitivity",
+            "date": "May 5, 2015",
+            "source": "Dr. Robert Nagourney",
+            "body": "<p>For the doubters: “People are of different sensitivities. We know that one person can get a bee sting and nothing happens; another goes into anaphylactic shock. Same bee sting, different reaction.” The same principle applies to electromagnetic hypersensitivity.</p>",
+            "link_url": "https://www.cbsnews.com/losangeles/news/woman-cuts-family-off-from-wifi-over-health-concerns/",
+            "link_label": "Source"
+          }
+        }
+      },
+      "block_order": [
+        "fact_epa",
+        "fact_radar",
+        "fact_swedish",
+        "fact_fcc",
+        "fact_bp",
+        "fact_insurance",
+        "fact_tumor",
+        "fact_microwaves",
+        "fact_bee"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "padding_top": 36,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "facts"
+  ]
+}

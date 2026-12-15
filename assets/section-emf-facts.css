@@ -1,0 +1,101 @@
+/* EMF Facts Section */
+
+.emf-facts__header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.emf-facts__heading {
+  margin: 0 0 1.5rem;
+}
+
+.emf-facts__description {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: rgba(var(--color-foreground), 0.8);
+}
+
+.emf-facts__list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.emf-fact {
+  background: #fff;
+  border: 1px solid rgba(var(--color-foreground), 0.1);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 2.4rem;
+  scroll-margin-top: 12rem;
+}
+
+@media screen and (min-width: 750px) {
+  .emf-fact {
+    padding: 3rem 3.2rem;
+  }
+}
+
+.emf-fact:target {
+  border-color: rgba(var(--color-foreground), 0.35);
+  box-shadow: var(--shadow-md);
+}
+
+.emf-fact__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  margin: 0 0 0.8rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.04rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.65);
+}
+
+.emf-fact__date + .emf-fact__source::before {
+  content: '·';
+  margin-right: 1.2rem;
+}
+
+.emf-fact__title {
+  margin: 0 0 1.2rem;
+  line-height: 1.3;
+}
+
+.emf-fact__body {
+  font-size: 1.6rem;
+  line-height: 1.65;
+}
+
+.emf-fact__body > :first-child {
+  margin-top: 0;
+}
+
+.emf-fact__body > :last-child {
+  margin-bottom: 0;
+}
+
+.emf-fact__body ul {
+  columns: 2;
+  column-gap: 3rem;
+  padding-left: 2rem;
+}
+
+.emf-fact__citation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  margin: 1.6rem 0 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(var(--color-foreground), 0.08);
+  font-size: 1.4rem;
+  color: rgba(var(--color-foreground), 0.7);
+}
+
+.emf-fact__citation a {
+  color: rgb(var(--color-link, var(--color-foreground)));
+  font-weight: 600;
+}

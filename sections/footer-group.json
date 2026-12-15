@@ -14,9 +14,9 @@
     "footer": {
       "type": "footer",
       "settings": {
-        "link_1_text": "EMF Fact Page",
-        "link_1_url": "https://stetzerizer-us.3dcartstores.com/EMF-Fact-Page_ep_104-1.html",
-        "link_1_external": true,
+        "link_1_text": "EMF Facts",
+        "link_1_url": "shopify://pages/emf-facts",
+        "link_1_external": false,
         "link_2_text": "Terms and Conditions",
         "link_2_url": "/policies/terms-of-service",
         "link_3_text": "Research Feed",
